@@ -1,1 +1,2 @@
 Se incluye contenido al archivo
+Linea 2 de texto
